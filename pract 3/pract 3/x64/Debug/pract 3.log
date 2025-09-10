@@ -1,0 +1,8 @@
+﻿  Man.cpp
+  People.cpp
+  pract 3.cpp
+C:\Users\st310-11\Desktop\Hvorenkov\pract 3\pract 3\pract 3.cpp(19,11): warning C4101: ArrWoman: неиспользованная локальная переменная
+C:\Users\st310-11\Desktop\Hvorenkov\pract 3\pract 3\pract 3.cpp(16,9): warning C4101: ArrMan: неиспользованная локальная переменная
+  Woman.cpp
+  Создание кода...
+  pract 3.vcxproj -> C:\Users\st310-11\Desktop\Hvorenkov\pract 3\x64\Debug\pract 3.exe
